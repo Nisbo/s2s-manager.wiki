@@ -1,5 +1,9 @@
 # Cron Management
 
+## Section start
+
+![Cron management section menu](images/cron-menu.png)
+
 ## Inventory
 
 **[25] Cron / Scheduled Tasks** reads user crontabs, `/etc/crontab`, existing `/etc/cron.d/*` files and periodic script directories. Entries are classified as:
@@ -10,7 +14,7 @@
 
 Ordinary prose comments and Debian's example header are not treated as jobs.
 
-![Simulated cron overview with managed and external jobs](images/cron-overview.png)
+![Cron overview with simulated managed and external jobs](images/cron-overview.png)
 
 ## Managed format
 
@@ -51,6 +55,18 @@ Unrelated variables, comments and jobs outside contiguous S2S blocks are preserv
 ## Add, edit and move
 
 The wizard collects name, schedule, command, logging behavior, execution user and initial status. Root is the default, but another existing user can be selected. Moving a managed per-user job installs the target copy first and rolls it back if removing the original fails.
+
+### Add a managed job
+
+![Cron name, schedule, command and logging steps](images/cron-add.png)
+
+After the schedule, enter the command, choose its output handling and confirm the execution user and initial status:
+
+![Cron command, logging, user and status steps](images/cron-command.png)
+
+The command shown in the final preview already contains the selected logging redirection. Verify it as one complete shell command before saving.
+
+![Cron job preview and backup location](images/cron-preview.png)
 
 ## Run now and verify cron
 

@@ -4,7 +4,7 @@ Welcome to the complete documentation for **S2S Manager**, an interactive Bash m
 
 ![Simulated S2S Manager main menu](images/main-menu.png)
 
-> The terminal screenshots use simulated documentation data. They show the real interface style and workflow without exposing addresses, keys or names from a production server.
+> The terminal screenshots use simulated documentation data. Their layout, colors, labels and dialog order follow the real version shown in the image. No production addresses, names, keys or PSKs are included.
 
 ## Start here
 

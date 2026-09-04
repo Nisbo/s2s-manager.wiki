@@ -36,7 +36,9 @@ The pre-flight view checks Debian, root access, required commands, strongSwan pa
 
 The main screen shows the hostname, primary IPv4, interface addresses, configured tunnels and all feature menus. Viewing inventories does not install a tunnel or enable a firewall.
 
-![Simulated S2S Manager main screen](images/main-menu.png)
+![S2S Manager main screen with simulated server and tunnel data](images/main-menu.png)
+
+The menu is grouped by purpose. The colored headings are navigation aids; selecting an entry still requires its displayed number. The tunnel table combines saved manager state with the current connection state.
 
 ## Recommended first workflow
 
