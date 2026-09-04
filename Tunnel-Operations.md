@@ -15,6 +15,8 @@
 - **[9] Reconnect tunnel** reloads/initiates the selected connection.
 - **[10] Tunnel diagnostics** inspects service, interface, routes, SA state, connectivity and logs.
 
+These live IPsec operations check the IPsec environment only when selected. If strongSwan or its route-based preparation is missing, the manager offers a detailed pre-flight view and an explicitly confirmed setup. This does not block the non-IPsec sections of the main menu.
+
 ![Connected tunnel diagnostics with simulated data](images/tunnel-diagnostics.png)
 
 ## Removal

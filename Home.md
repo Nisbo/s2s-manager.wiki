@@ -21,7 +21,7 @@ Welcome to the complete documentation for **S2S Manager**, an interactive Bash m
 
 ## Current scope
 
-The manager handles the complete IPsec tunnel lifecycle, imports existing strongSwan/VTI and WireGuard configurations before take-over, creates safety backups, and exposes read-only diagnostics for routing and packet filtering. UFW and cron have separate guarded management workflows. Provider firewalls and remote client tests remain outside the server and must be handled independently.
+The manager handles the complete IPsec tunnel lifecycle, imports existing strongSwan/VTI and WireGuard configurations before take-over, creates safety backups, and exposes read-only diagnostics for routing and packet filtering. UFW and cron have separate guarded management workflows. The complete menu also works without IPsec: strongSwan preparation is offered only when an operation actually needs it. Provider firewalls and remote client tests remain outside the server and must be handled independently.
 
 ## Safety first
 
