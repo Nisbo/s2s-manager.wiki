@@ -1,5 +1,7 @@
 # WireGuard
 
+**English** | [[Deutsch|DE - WireGuard]]
+
 ## Section start
 
 ![WireGuard section menu](images/wireguard-menu.png)

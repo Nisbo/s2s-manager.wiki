@@ -1,5 +1,7 @@
 # Architecture and Concepts
 
+**English** | [[Deutsch|DE - Architektur und Konzepte]]
+
 ## Saved state versus installed state
 
 S2S Manager separates its saved definitions from active Debian configuration:

@@ -1,5 +1,7 @@
 # Firewall and Packet Paths
 
+**English** | [[Deutsch|DE - Firewall und Paketpfade]]
+
 ## Provider firewall versus UFW
 
 The provider firewall is outside the VPS. UFW is inside Debian. A port must pass every relevant layer; an UFW allow rule cannot override a provider-side block.

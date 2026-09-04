@@ -1,5 +1,7 @@
 # Server Status
 
+**English** | [[Deutsch|DE - Serverstatus]]
+
 ## Main-screen identity
 
 The main screen shows hostname, primary public IPv4 and non-loopback global IPv4 addresses per interface. This makes it easier to confirm which VPS is being managed before changing a tunnel.

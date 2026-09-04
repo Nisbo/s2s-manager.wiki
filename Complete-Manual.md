@@ -1,6 +1,8 @@
 # IPsec S2S Manager — Manual
 
-This manual describes **IPsec S2S Manager 1.3.19**.
+**English** | [[Deutsch|DE - Komplettes Handbuch]]
+
+This manual describes **IPsec S2S Manager 2.1.0**.
 
 All IP addresses, hostnames, client names and networks below are fictional documentation data.
 

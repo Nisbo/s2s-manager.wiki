@@ -1,5 +1,7 @@
 # IPsec - UniFi and Debian
 
+**English** | [[Deutsch|DE - IPsec UniFi und Debian]]
+
 ## Information to collect
 
 - Debian public IPv4

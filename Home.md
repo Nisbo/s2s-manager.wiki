@@ -1,5 +1,7 @@
 # S2S Manager Wiki
 
+**English** | [[Deutsch|DE - Startseite]]
+
 Welcome to the complete documentation for **S2S Manager**, an interactive Bash manager for route-based IKEv2/IPsec tunnels, WireGuard remote access, UFW, packet-path diagnostics and cron jobs on Debian 13.
 
 ![Simulated S2S Manager main menu](images/main-menu.png)

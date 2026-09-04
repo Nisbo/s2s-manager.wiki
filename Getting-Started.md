@@ -1,5 +1,7 @@
 # Getting Started
 
+**English** | [[Deutsch|DE - Erste Schritte]]
+
 ## Requirements
 
 - Debian 13

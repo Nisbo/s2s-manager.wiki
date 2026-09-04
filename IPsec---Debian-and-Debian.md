@@ -1,5 +1,7 @@
 # IPsec - Debian and Debian
 
+**English** | [[Deutsch|DE - IPsec Debian und Debian]]
+
 ## Overview
 
 The manager can create one side and generate a mirrored peer bundle containing the matching endpoint/VTI values, remote networks and the same PSK. Treat the bundle as a password.

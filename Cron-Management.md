@@ -1,5 +1,7 @@
 # Cron Management
 
+**English** | [[Deutsch|DE - Cron-Verwaltung]]
+
 ## Section start
 
 ![Cron management section menu](images/cron-menu.png)

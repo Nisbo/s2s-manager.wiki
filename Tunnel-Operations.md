@@ -1,5 +1,7 @@
 # Tunnel Operations
 
+**English** | [[Deutsch|DE - Tunnelverwaltung]]
+
 ## Configuration
 
 - **[1] Show tunnel configuration** displays saved values and live state. Option `A` provides a combined network/route overview.

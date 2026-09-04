@@ -1,5 +1,7 @@
 # Troubleshooting
 
+**English** | [[Deutsch|DE - Fehlerbehebung]]
+
 ## Start with evidence
 
 Record the selected tunnel/client, manager version, service state and exact error. Use the relevant built-in diagnostics before changing configuration.

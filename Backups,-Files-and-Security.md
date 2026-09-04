@@ -1,5 +1,7 @@
 # Backups, Files and Security
 
+**English** | [[Deutsch|DE - Backups Dateien und Sicherheit]]
+
 ## Manager state
 
 ```text
