@@ -15,6 +15,8 @@
 - **[9] Reconnect tunnel** reloads/initiates the selected connection.
 - **[10] Tunnel diagnostics** inspects service, interface, routes, SA state, connectivity and logs.
 
+![Simulated connected tunnel diagnostics](images/tunnel-diagnostics.png)
+
 ## Removal
 
 - **[11] Uninstall** removes active Debian integration while retaining definition and PSK.

@@ -20,6 +20,8 @@ Before enabling UFW:
 
 Permanent rules remain until deleted. Temporary rules use a persistent systemd timer, are shown in yellow with their expiration, and survive reboot until expiry. Ordinary active-UFW rule changes take effect immediately; reload is normally unnecessary.
 
+![Simulated UFW rule overview](images/ufw-rules.png)
+
 ## INPUT versus FORWARD
 
 - `INPUT`: destination is a service listening on the Debian host.
@@ -43,6 +45,8 @@ The manager checks interface state, forwarding, route selection, WireGuard peer 
 The read-only packet-filter menu shows backend, policies, counters, complete filter/NAT views, Docker chains, VPN-related rules and table 220. Packet-path analysis accepts source, ingress interface, original destination, protocol and port, then identifies exact DNAT and relevant rule candidates.
 
 Rules are ordered and may include nftables compatibility chains. The tool presents evidence rather than claiming a guaranteed verdict for arbitrary complex rules.
+
+![Simulated read-only DNAT and forwarding analysis](images/packet-path.png)
 
 ## Useful external checks
 

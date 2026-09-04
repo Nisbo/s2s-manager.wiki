@@ -42,6 +42,8 @@ The managed `/24` can be changed while preserving server/client keys and client 
 
 Check service state, interface address, listen port, endpoint, forwarding, table-220 route, handshakes and counters. `Handshake: Never` after restart can simply mean the client has not sent traffic yet.
 
+![Simulated WireGuard status with two clients](images/wireguard-status.png)
+
 ## Reset
 
 The reset workflow removes manager-owned WireGuard server/client state after confirmation while leaving Debian packages and IPsec tunnels intact. Review UFW rules separately.

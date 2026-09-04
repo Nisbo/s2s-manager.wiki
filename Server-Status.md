@@ -18,6 +18,8 @@ The read-only system view reports:
 - uptime and load averages
 - embedded S2S pre-flight state
 
+![Simulated VPS and operating-system status](images/server-status.png)
+
 Linux usable memory is usually lower than the advertised VPS amount because firmware/kernel/reserved regions are excluded. For example, a booked 4 GiB VPS showing approximately 3.8 GiB is normal.
 
 The guest can often identify KVM or QEMU but usually cannot prove whether the hidden host is controlled by Proxmox, OpenStack, VMware tooling or another platform. The manager reports this limitation instead of guessing.

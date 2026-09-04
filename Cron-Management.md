@@ -10,6 +10,8 @@
 
 Ordinary prose comments and Debian's example header are not treated as jobs.
 
+![Simulated cron overview with managed and external jobs](images/cron-overview.png)
+
 ## Managed format
 
 ```cron

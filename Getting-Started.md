@@ -36,6 +36,8 @@ The pre-flight view checks Debian, root access, required commands, strongSwan pa
 
 The main screen shows the hostname, primary IPv4, interface addresses, configured tunnels and all feature menus. Viewing inventories does not install a tunnel or enable a firewall.
 
+![Simulated S2S Manager main screen](images/main-menu.png)
+
 ## Recommended first workflow
 
 1. Open **[20] Show system status** and verify the detected server.
