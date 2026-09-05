@@ -12,7 +12,7 @@ Die deutsche Dokumentation wird kapitelweise gepflegt. Diese Seite ist der volls
 6. [[DE - WireGuard]] – Server, Import, Übernahme, Clients, Netzänderung und Reset
 7. [[DE - Firewall und Paketpfade]] – UFW, Access Check, IPTABLES, Docker und DNAT
 8. [[DE - Cron-Verwaltung]] – Inventar, Metadaten, Assistent, Übernahme, Ausführung und Backups
-9. [[DE - Samba und Dateifreigaben]] – externe Shares, Gruppenbereiche, Benutzer, Rechte und Diagnose
+9. [[DE - Samba und Dateifreigaben]] – externe Shares, Gruppenbereiche, Benutzer, Zugriffsmatrix, Live-Sitzungen, Rechte und Diagnose
 10. [[DE - Serverstatus]] – Hardware-, VM-, Speicher- und Laufzeitinformationen
 11. [[DE - Backups Dateien und Sicherheit]] – alle wichtigen Pfade, Geheimnisse und Wiederherstellung
 12. [[DE - Fehlerbehebung]] – systematische Diagnose und wichtige Kommandos

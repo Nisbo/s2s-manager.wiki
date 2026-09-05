@@ -183,7 +183,7 @@ Shows the live IPv4 filter and NAT state, default policies, counters, Docker cha
 Inventories and manages regular entries from user crontabs, `/etc/crontab` and existing `/etc/cron.d/*` files. Periodic directory scripts are displayed separately. Unmanaged jobs require explicit takeover before editing, status changes, manual execution or deletion. Every write is backed up and protected against concurrent external changes.
 
 ## [26] Samba / File Shares
-Opens optional Samba management. It inventories effective shares as SYSTEM, EXTERNAL or S2S; supports controlled external-share take-over, group workspaces, Linux/Samba users, root-directory permission checks, validation/reload and TCP 445 firewall guidance. Samba is not installed merely by opening the manager or this menu. See [[Samba and File Shares]] for the maintained detailed workflow.
+Opens optional Samba management. It inventories effective shares as SYSTEM, EXTERNAL or S2S; supports controlled external-share take-over, group workspaces, guided groups and users, exact edit previews, a read-only access matrix, live `smbstatus`, root-directory permission checks, validation/reload and trusted-source TCP 445 firewall rules. Samba is not installed merely by opening the manager or this menu. See [[Samba and File Shares]] for the maintained detailed workflow.
 
 ---
 
