@@ -34,7 +34,7 @@ To update the local copy, repeat the same three commands from its directory. Man
 
 ## First start
 
-The complete main menu opens immediately; starting the manager does not install or require strongSwan. Cron, UFW, IPTABLES, WireGuard and system information can be used independently. When a live IPsec operation needs strongSwan, the manager opens a dedicated setup screen that can display the detailed pre-flight result or offer explicitly confirmed installation/repair. Returning to the main menu changes nothing. UFW, WireGuard, `qrencode` and cron dependencies remain confined to their respective workflows and are also installed only after confirmation.
+The complete main menu opens immediately; starting the manager does not install or require strongSwan. Cron, UFW, IPTABLES, WireGuard, Samba and system information can be used independently. When a live IPsec operation needs strongSwan, the manager opens a dedicated setup screen that can display the detailed pre-flight result or offer explicitly confirmed installation/repair. Returning to the main menu changes nothing. UFW, WireGuard, `qrencode`, cron and Samba dependencies remain confined to their respective workflows and are also installed only after confirmation.
 
 The main screen shows the hostname, primary IPv4, interface addresses, configured tunnels and all feature menus. Viewing inventories does not install a tunnel or enable a firewall.
 

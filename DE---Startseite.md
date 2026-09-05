@@ -2,7 +2,7 @@
 
 [[English|Home]] | **Deutsch**
 
-Willkommen bei der vollständigen Dokumentation für **S2S Manager**, den interaktiven Bash-Manager für routenbasierte IKEv2/IPsec-Tunnel, WireGuard, UFW, Paketpfad-Diagnosen und Cronjobs unter Debian 13.
+Willkommen bei der vollständigen Dokumentation für **S2S Manager**, den interaktiven Bash-Manager für routenbasierte IKEv2/IPsec-Tunnel, WireGuard, UFW, Paketpfad-Diagnosen, Cronjobs und Samba-Freigaben unter Debian 13.
 
 ![Simuliertes Hauptmenü des S2S Managers](images/main-menu.png)
 
@@ -18,12 +18,13 @@ Willkommen bei der vollständigen Dokumentation für **S2S Manager**, den intera
 - **WireGuard-Clients:** [[DE - WireGuard]]
 - **Firewall und Paketpfade:** [[DE - Firewall und Paketpfade]]
 - **Cronjobs:** [[DE - Cron-Verwaltung]]
+- **Samba-Freigaben und Benutzer:** [[DE - Samba und Dateifreigaben]]
 - **Serverinformationen:** [[DE - Serverstatus]]
 - **Dateien und Wiederherstellung:** [[DE - Backups Dateien und Sicherheit]]
 - **Probleme untersuchen:** [[DE - Fehlerbehebung]]
 - **Gesamtübersicht:** [[DE - Komplettes Handbuch]]
 
-Das vollständige Menü funktioniert auch ohne IPsec. strongSwan wird erst angeboten, wenn eine gewählte IPsec-Operation es benötigt. Provider-Firewalls und echte Tests von Remote-Geräten bleiben außerhalb des Servers.
+Das vollständige Menü einschließlich Samba funktioniert auch ohne IPsec. strongSwan wird erst angeboten, wenn eine gewählte IPsec-Operation es benötigt. Provider-Firewalls und echte Tests von Remote-Geräten bleiben außerhalb des Servers.
 
 ## Sicherheit
 

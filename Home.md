@@ -2,7 +2,7 @@
 
 **English** | [[Deutsch|DE - Startseite]]
 
-Welcome to the complete documentation for **S2S Manager**, an interactive Bash manager for route-based IKEv2/IPsec tunnels, WireGuard remote access, UFW, packet-path diagnostics and cron jobs on Debian 13.
+Welcome to the complete documentation for **S2S Manager**, an interactive Bash manager for route-based IKEv2/IPsec tunnels, WireGuard remote access, UFW, packet-path diagnostics, cron jobs and Samba shares on Debian 13.
 
 ![Simulated S2S Manager main menu](images/main-menu.png)
 
@@ -17,13 +17,14 @@ Welcome to the complete documentation for **S2S Manager**, an interactive Bash m
 - **Configure remote clients:** [[WireGuard]]
 - **Manage or diagnose firewall paths:** [[Firewall and Packet Paths]]
 - **Manage scheduled tasks:** [[Cron Management]]
+- **Manage Samba shares and users:** [[Samba and File Shares]]
 - **Recover or inspect files:** [[Backups, Files and Security]]
 - **Something is not working:** [[Troubleshooting]]
 - **Single-page offline-style reference:** [[Complete Manual]]
 
 ## Current scope
 
-The manager handles the complete IPsec tunnel lifecycle, imports existing strongSwan/VTI and WireGuard configurations before take-over, creates safety backups, and exposes read-only diagnostics for routing and packet filtering. UFW and cron have separate guarded management workflows. The complete menu also works without IPsec: strongSwan preparation is offered only when an operation actually needs it. Provider firewalls and remote client tests remain outside the server and must be handled independently.
+The manager handles the complete IPsec tunnel lifecycle, imports existing strongSwan/VTI, WireGuard and Samba configurations before take-over, creates safety backups, and exposes read-only diagnostics for routing and packet filtering. UFW, cron and Samba have separate guarded management workflows. The complete menu also works without IPsec: strongSwan preparation is offered only when an operation actually needs it. Provider firewalls and remote client tests remain outside the server and must be handled independently.
 
 ## Safety first
 

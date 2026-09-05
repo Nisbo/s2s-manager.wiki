@@ -15,6 +15,7 @@
 /root/s2s-manager/wireguard/exports/    Clientdateien
 /root/s2s-manager/firewall/             temporäre UFW-Regeln
 /root/s2s-manager/cron/backups/         Cron-Quellbackups
+/root/s2s-manager/samba/backups/        Samba-Konfigurationsbackups
 ```
 
 Installierte Dateien liegen unter anderem in `/etc/swanctl/conf.d/`, `/usr/local/sbin/`, `/etc/systemd/system/`, `/etc/strongswan.d/s2s-manager-route-based.conf`, `/etc/wireguard/wg0.conf` und `/etc/sysctl.d/99-s2s-manager-wireguard.conf`.
@@ -26,6 +27,7 @@ Installierte Dateien liegen unter anderem in `/etc/swanctl/conf.d/`, `/usr/local
 | Debian-Peer-Bundle | `/root/s2s-manager/exports/*.s2s-peer` | gespiegelte Peer-Konfiguration |
 | WireGuard-Änderung | `/root/s2s-manager/wireguard/backups/` | Rollback/Sicherheitskopie |
 | Cron-Änderung | `/root/s2s-manager/cron/backups/` | vollständige betroffene Quelle |
+| Samba-Änderung/Übernahme | `/root/s2s-manager/samba/backups/` | betroffene Quellen und Manager-Include |
 
 Backups werden nicht automatisch bereinigt. PSKs, private Schlüssel, Clientexporte, QR-Codes und Archive sind geheim und gehören nicht in öffentliche Issues.
 

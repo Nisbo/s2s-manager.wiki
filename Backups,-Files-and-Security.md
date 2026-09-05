@@ -15,6 +15,7 @@
 /root/s2s-manager/wireguard/exports/    generated client files
 /root/s2s-manager/firewall/             temporary UFW rule state
 /root/s2s-manager/cron/backups/         cron source backups
+/root/s2s-manager/samba/backups/        Samba configuration backups
 ```
 
 ## Installed system files
@@ -37,6 +38,7 @@
 | Debian peer bundle | `/root/s2s-manager/exports/*.s2s-peer` | Create mirrored peer configuration |
 | WireGuard migration/change | `/root/s2s-manager/wireguard/backups/` | Rollback/safety copy |
 | Cron write | `/root/s2s-manager/cron/backups/` | Preserve complete affected cron source |
+| Samba create/edit/take-over | `/root/s2s-manager/samba/backups/` | Preserve affected Samba sources and manager include |
 
 Safety backups are retained until manually removed.
 

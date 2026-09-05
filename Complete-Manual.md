@@ -2,7 +2,7 @@
 
 **English** | [[Deutsch|DE - Komplettes Handbuch]]
 
-This manual describes **IPsec S2S Manager 2.1.0**.
+This manual describes **IPsec S2S Manager 2.2.0**.
 
 All IP addresses, hostnames, client names and networks below are fictional documentation data.
 
@@ -92,7 +92,7 @@ The main menu starts with a compact local server identity block. It shows the ho
   [12] Delete tunnel completely                [14] Take over imported tunnel
                                                 [15] Show Take Over backups
 
-  EXPORT / TRANSFER                            SYSTEM / VPN / UFW / IPTABLES / CRON
+  EXPORT / TRANSFER                            SYSTEM / VPN / FIREWALL / CRON / SAMBA
   [16] Tunnel backup / restore                 [20] Show system status
   [17] Create Debian peer bundle               [21] WireGuard
   [18] Transfer Debian peer bundle via SCP
@@ -100,6 +100,7 @@ The main menu starts with a compact local server identity block. It shows the ho
                                                 [23] Access Check (read-only)
                                                 [24] IPTABLES / Packet Filter (read-only)
                                                 [25] Cron / Scheduled Tasks
+                                                [26] Samba / File Shares
 ```
 
 ---
@@ -180,6 +181,9 @@ Shows the live IPv4 filter and NAT state, default policies, counters, Docker cha
 
 ## [25] Cron / Scheduled Tasks
 Inventories and manages regular entries from user crontabs, `/etc/crontab` and existing `/etc/cron.d/*` files. Periodic directory scripts are displayed separately. Unmanaged jobs require explicit takeover before editing, status changes, manual execution or deletion. Every write is backed up and protected against concurrent external changes.
+
+## [26] Samba / File Shares
+Opens optional Samba management. It inventories effective shares as SYSTEM, EXTERNAL or S2S; supports controlled external-share take-over, group workspaces, Linux/Samba users, root-directory permission checks, validation/reload and TCP 445 firewall guidance. Samba is not installed merely by opening the manager or this menu. See [[Samba and File Shares]] for the maintained detailed workflow.
 
 ---
 

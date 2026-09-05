@@ -32,7 +32,7 @@ Zur Aktualisierung dieselben Befehle im Verzeichnis der Datei wiederholen. Zusta
 
 ## Erster Start
 
-Das vollständige Hauptmenü öffnet sich sofort. strongSwan wird weder installiert noch vorausgesetzt. Cron, UFW, IPTABLES, WireGuard und Systeminformationen funktionieren unabhängig. Erst eine live benötigte IPsec-Aktion öffnet die Abfrage für Detailprüfung oder ausdrücklich bestätigte Installation/Reparatur. **Back** verändert nichts.
+Das vollständige Hauptmenü öffnet sich sofort. strongSwan wird weder installiert noch vorausgesetzt. Cron, UFW, IPTABLES, WireGuard, Samba und Systeminformationen funktionieren unabhängig. Erst eine live benötigte IPsec-Aktion öffnet die Abfrage für Detailprüfung oder ausdrücklich bestätigte Installation/Reparatur. **Back** verändert nichts.
 
 ![Hauptmenü mit simulierten Daten](images/main-menu.png)
 
