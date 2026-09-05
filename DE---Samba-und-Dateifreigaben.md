@@ -34,6 +34,6 @@ Möglich sind vorhandene Linux-Benutzer, neue normale Linux-Benutzer und Samba-o
 
 Die Rechteprüfung zeigt Pfad, Zugriffsbeschränkung, Force Group sowie Eigentümer/Modus des Stammverzeichnisses. Bei Manager-Shares kann nur dessen Gruppe/Modus auf `2770` repariert werden; Inhalte werden nie rekursiv verändert.
 
-SMB nutzt normalerweise TCP 445. Nur vertrauenswürdige LAN-, WireGuard- oder S2S-CIDRs erlauben. Der UFW-Hinweis kann den vorhandenen permanenten Regelassistenten öffnen; die Provider-Firewall bleibt separat.
+SMB nutzt normalerweise TCP 445. Menüpunkt **13** besitzt dafür einen eigenen Samba-Firewallablauf: TCP, Port 445, permanente Laufzeit und Regelbeschreibung sind vorbelegt. Er listet konfigurierte entfernte S2S-Netze sowie das verwaltete WireGuard-Clientnetz auf, kennzeichnet bereits erlaubte Quellen und akzeptiert alternativ eine eigene vertrauenswürdige IPv4/CIDR. Tunnel-Transfernetze, Docker-Netze und öffentlicher Zugriff über `any` werden bewusst nicht angeboten. Die Provider-Firewall bleibt separat.
 
 Die Diagnose prüft smbd-Dienst/Bootstatus, `testparm`, TCP 445, Benutzerdatenbank, Manager-Include und Journal. Eine ungültige Konfiguration wird nicht neu geladen.

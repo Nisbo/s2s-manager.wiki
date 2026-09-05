@@ -36,6 +36,6 @@ Supported choices are an existing Linux user, a new normal Linux user, or a Samb
 
 The permission check displays effective path, access restriction, force group and root directory owner/mode. For a managed share it can repair only the root group and mode to `2770`; contents are never recursively rewritten.
 
-SMB normally uses TCP 445. Permit it only from trusted LAN, WireGuard or S2S CIDRs. The UFW guidance can open the existing permanent-rule wizard; provider firewall rules remain separate.
+SMB normally uses TCP 445. Menu entry **13** provides a dedicated Samba firewall flow: TCP, port 445, the permanent lifetime and the rule description are pre-filled. It lists configured remote S2S networks and the managed WireGuard client network, marks sources already allowed, and also accepts a custom trusted IPv4/CIDR. Tunnel transfer networks, Docker networks and public `any` access are deliberately not offered. Provider firewall rules remain separate.
 
 Diagnostics check `smbd` active/enabled state, `testparm`, TCP 445, Samba user database, manager include and recent journal entries. Validate/reload never reloads an invalid configuration.
